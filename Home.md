@@ -8,7 +8,7 @@ Before you begin to use the scripts I would advise confirming your set-up before
 ```
 $PSVersionTable.PSVersion
 ```
-[[versioncheck.png|alt=Version result]]
+[[/images/versioncheck.png|alt=Version result]]
 
 
 
