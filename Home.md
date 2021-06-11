@@ -1,8 +1,9 @@
-## Welcome to the MSTeamsScripts wiki!
+# Welcome to the MSTeamsScripts wiki!
 
 Before you begin to use the scripts I would advise confirming your set-up before you begin (as below)  
-
-### Check PowerShell version
+  
+  
+## Check PowerShell version
 1. Open Powershell ISE(as Administrator) and check version of windows PowerShell using the command below;
 
 ```
@@ -11,8 +12,9 @@ $PSVersionTable.PSVersion
 [[/images/versioncheck.png|alt=Version result]]
 
 2. If you do not have version 5.1 update as per [this](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-5.1) tutorial. At the time of writing, PowerShell 7.1 is not yet supported.
-
-### Install MicrosoftTeams module
+  
+  
+## Install MicrosoftTeams module
 Once running PowerShell version 5.1, you can begin the installation of the Teams PowerShell Module. To install this module:
 1. Open Microsoft Powershell ISE as Administrator.
 2. Run the following command to install it from [PowershellGallery](https://www.powershellgallery.com/packages/MicrosoftTeams/2.3.2-preview)
@@ -28,5 +30,6 @@ Get-InstalledModule
 ```
 [[/images/InstalledModule.png|alt=Module Installed script]]
 
-### Get your teams GroupId
+  
+## Get your teams GroupId
 
