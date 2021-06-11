@@ -44,3 +44,4 @@ A pop up should be open and your team details will be printed to the screen.
 ```
 Get-Team -DisplayName <YourTeamNameHere>
 ```
+[[/images/groupid.png|alt=display group id]]  
