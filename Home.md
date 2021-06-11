@@ -12,5 +12,21 @@ $PSVersionTable.PSVersion
 
 2. If you do not have version 5.1 update as per [this](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-5.1) tutorial. At the time of writing, PowerShell 7.1 is not yet supported.
 
+### Install MicrosoftTeams module
+Once running PowerShell version 5.1, you can begin the installation of the Teams PowerShell Module. To install this module:
+1. Open Microsoft Powershell ISE as Administrator.
+2. Run the following command to install it from [PowershellGallery](https://www.powershellgallery.com/packages/MicrosoftTeams/2.3.2-preview)
+```
+Install-Module -Name MicrosoftTeams
+```
+Note: You may get a warning as below, it is primarily as PowershellGallery also has user submitted modules that can pose a security risk. The [MicrosoftTeams](https://www.powershellgallery.com/packages/MicrosoftTeams/2.3.2-preview) module however is maintained by Microsoft.
+[[/images/installmodule.png|alt=Warning]]
+3. You have now installed the latest version of the Microsoft Teams PowerShell Module
+4. To confirm which version you have installed you can use;
+```
+Get-InstalledModule
+```
+[[/images/InstalledModule.png|alt=Module Installed script]]
 
+### Get your teams GroupId
 
