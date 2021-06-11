@@ -10,6 +10,7 @@ $PSVersionTable.PSVersion
 ```
 [[/images/versioncheck.png|alt=Version result]]
 
+2. If you do not have version 5.1 update as per [this](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-5.1) tutorial. At the time of writing, PowerShell 7.1 is not yet supported.
 
 
 
