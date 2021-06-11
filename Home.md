@@ -22,14 +22,25 @@ Once running PowerShell version 5.1, you can begin the installation of the Teams
 Install-Module -Name MicrosoftTeams
 ```
 Note: You may get a warning as below, it is primarily as PowershellGallery also has user submitted modules that can pose a security risk. The [MicrosoftTeams](https://www.powershellgallery.com/packages/MicrosoftTeams/2.3.2-preview) module however is maintained by Microsoft.
-[[/images/installmodule.png|alt=Warning]]
+[[/images/installmodule.png|alt=Warning]]  
 3. You have now installed the latest version of the Microsoft Teams PowerShell Module
 4. To confirm which version you have installed you can use;
 ```
 Get-InstalledModule
 ```
-[[/images/InstalledModule.png|alt=Module Installed script]]
+[[/images/installedModule.png|alt=Module Installed script]]
 
   
 ## Get your teams GroupId
+You will need your Teams GroupId for most tasks.
+1. First you will need to log into MSTeams via Powershell ISE. To do so I recommended being logged in to the Team via your app/browser.  Then using the following command line code that will allow you to connect to your account.
+```
+Connect-MicrosoftTeams 
+```
+A pop up should be open and your team details will be printed to the screen.
+[[/images/connect.png|alt=connect to teams]]  
 
+2. Now you need the Group ID of the Team you would like to add the channels to. Use the command:
+```
+Get-Team -DisplayName <YourTeamNameHere>
+```
