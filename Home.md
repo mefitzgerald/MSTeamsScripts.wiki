@@ -28,7 +28,7 @@ Note: You may get a warning as below, it is primarily as PowershellGallery also 
 ```
 Get-InstalledModule
 ```
-[[/images/installedModule.png|alt=Module Installed script]]
+[[/images/installedMod.png|alt=Module Installed script]]
 
   
 ## Get your teams GroupId
@@ -40,7 +40,8 @@ Connect-MicrosoftTeams
 A pop up should be open and your team details will be printed to the screen.
 [[/images/connect.png|alt=connect to teams]]  
 
-2. Now you need the Group ID of the Team you would like to add the channels to. Use the command:
+2. Now you need the Group ID of the Team that you would like to add the channels to.   
+Use the command:
 ```
 Get-Team -DisplayName <YourTeamNameHere>
 ```
